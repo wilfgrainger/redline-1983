@@ -1,4 +1,4 @@
-import{r as xi,l as Dl,p as Il,j as Ul}from"./index-CMu1by7Q.js";/**
+import{r as xi,B as Dl,D as Il,j as Ul}from"./Wordmark-AzTRQCOL.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
